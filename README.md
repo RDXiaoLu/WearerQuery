@@ -6,9 +6,19 @@
 
 In the assembly example, two people reach for the same keypad. The **solid mint box** marks the camera wearer's hand and the **dashed amber box** marks the other person's hand. Follow the **white ring** in each prediction. A plausible hand pose can still belong to the wrong person.
 
-**[Explore the interactive project page](https://rdxiaolu.github.io/WearerQuery/)** · English / 中文
+**[Watch the synchronized comparisons](https://rdxiaolu.github.io/WearerQuery/#video)** · [Explore the project](https://rdxiaolu.github.io/WearerQuery/) · English / 中文
 
-Switch off the boxes and skeletons to inspect the image, then compare the three predictions on the same crop. For offline viewing, download the repository and open `index.html` in a browser.
+## Video comparisons
+
+Each column shows the same hand crop at the same instant. The clips play at quarter speed and use consecutive frames with saved predictions. Select **Inspect frame** to pause on the annotated moment, or step through the video one frame at a time. The observations below concern the marked frames.
+
+| Clip (MP4) | Frame | What to look for |
+|:--|:--|:--|
+| [Electronics assembly](./clips/assembly.mp4) | 11 / 30 | Both baselines place the wrist on the pointing hand. WearerQuery locates the left hand holding the keypad. |
+| [Component assembly](./clips/components.mp4) | 12 / 30 | ACE-Ego-Hand follows the bystander. ViDiHand2 matches the target box but misses the wrist. WearerQuery matches both. |
+| [Food preparation](./clips/food-prep.mp4) | 16 / 18 | The wearer's right hand is on the left of the image. Only WearerQuery matches both its wrist and box. |
+
+A predicted wrist can move outside the visible crop. The [still gallery](https://rdxiaolu.github.io/WearerQuery/#examples) lets you turn off the boxes and skeletons to inspect the underlying hand region. For offline viewing, download and extract the repository, keep the `clips` folder beside `index.html`, and open the HTML file in a browser.
 
 ## How WearerQuery works
 
@@ -43,4 +53,4 @@ We evaluated the frozen model on the left view of 3,600 [EHLE](https://ropedia.g
 
 ## What's included
 
-The interactive gallery presents seven selected low-resolution crops with saved predictions, including a failure in the kitchen scene. The rotating hand is an illustration. The model implementation, weights, source recordings and complete annotations remain private.
+The preview contains three short, silent comparisons and seven selected stills, including a failure in the kitchen scene. All footage is limited to approved, low-resolution hand regions. The rotating hand is an illustration. The model implementation, weights, source recordings and complete annotations remain private.
