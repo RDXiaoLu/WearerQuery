@@ -6,7 +6,7 @@
 
 In the assembly example, two people reach for the same keypad. The **solid mint box** marks the camera wearer's hand and the **dashed amber box** marks the other person's hand. Follow the **white ring** in each prediction. A plausible hand pose can still belong to the wrong person.
 
-**[Explore the interactive project page](https://wearerquery-preview.nutmegleopard512.chatgpt.site/)** · English / 中文
+**[Explore the interactive project page](https://rdxiaolu.github.io/WearerQuery/)** · English / 中文
 
 Switch off the boxes and skeletons to inspect the image, then compare the three predictions on the same crop. For offline viewing, download the repository and open `index.html` in a browser.
 
